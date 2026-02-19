@@ -47,11 +47,7 @@ venv.bak/
 *.sublime-workspace
 *.sublime-project
 
-# Jupyter Notebook
-.ipynb_checkpoints
-.jupyter/
-*.ipynb_checkpoints/
-*.ipynb
+
 
 # Dependencies
 .uv/
