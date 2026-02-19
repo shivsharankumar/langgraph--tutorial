@@ -1,0 +1,16 @@
+[project]
+name = "langraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.10",
+    "langchain-google-genai>=4.2.0",
+    "langchain-openai>=1.1.10",
+    "langgraph>=1.0.8",
+    "langsmith>=0.7.3",
+    "notebook>=7.5.3",
+    "openai>=2.21.0",
+    "python-dotenv>=1.2.1",
+]
